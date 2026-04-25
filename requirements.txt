@@ -1,0 +1,27 @@
+# MeetingMind 依赖
+# pip install -r requirements.txt
+
+# Web 服务
+flask>=2.0
+
+# 音频录制（优先 sounddevice，回退 pyaudio）
+sounddevice>=0.4.0
+pyaudio>=0.2.0
+
+# 系统托盘
+pystray>=0.19.0
+Pillow>=8.0  # pystray 依赖
+
+# 全局热键
+keyboard>=0.13.0
+
+# 数据处理
+numpy>=1.20
+
+# 导出格式
+python-docx>=0.8.0
+markdown>=3.3
+weasyprint>=50.0   # PDF 导出（可选，无此库时降级为 HTML）
+
+# HTTP 请求
+requests>=2.25.0
